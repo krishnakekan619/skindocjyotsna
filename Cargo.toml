@@ -19,14 +19,14 @@ argon2 = "0.6"
 # default-features off: skips the HTML layout engine; we position text ourselves.
 printpdf = { version = "0.12", default-features = false }
 # "bundled" compiles SQLite into the app: same SQLite version on Windows and macOS, nothing to install.
-rusqlite = { version = "0.40", features = ["bundled", "backup"] }
+rusqlite = { version = "0.43", features = ["bundled", "backup"] }
 rusqlite_migration = "2.6"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"
 # Must stay on the same minor release as the npm packages @tauri-apps/api and @tauri-apps/cli
 # (package.json), or `tauri build` refuses to run: update all three together.
-tauri = { version = "~2.12", features = [] }
+tauri = { version = "~2.13", features = [] }
 tauri-build = { version = "2.6", features = [] }
 tauri-plugin-single-instance = "2.4"
 # Opens exported PDFs and folders with the OS default app (called from Rust only).
